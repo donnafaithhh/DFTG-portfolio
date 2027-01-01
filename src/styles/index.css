@@ -52,6 +52,16 @@
 .contact-tile:hover { transform: translateY(-4px); }
 .contact-tile img { width: 44px; height: 44px; object-fit: contain; }
 
+.education { padding: 16px 0; }
+.education > h2 { font-size: 2.2rem; margin: 0; }
+.schools {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 2rem;
+}
+.schools h3 { margin: 0 0 0.25rem; color: var(--plum); line-height: 1.2; }
+.schools .card { border-top: 10px solid var(--peach); }
+
 @media (max-width: 768px) {
   .hero, .about { flex-direction: column; gap: 2rem; }
   .hero { text-align: center; }
