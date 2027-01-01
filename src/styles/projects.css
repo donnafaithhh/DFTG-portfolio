@@ -1,0 +1,9 @@
+/* Projects page */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 2rem;
+}
+.grid .card { display: flex; flex-direction: column; }
+.folder { width: 56px; height: 56px; }
+.card-link { margin: auto 0 0; padding-top: 1rem; }

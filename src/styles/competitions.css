@@ -1,0 +1,10 @@
+/* Competitions page (card layout comes from projects.css) */
+.grid .card { border-top: 10px solid var(--peach); }
+.badge {
+  align-self: flex-start;
+  margin: 0.5rem 0;
+  padding: 0.2rem 0.9rem;
+  background: var(--butter);
+  border-radius: 99px;
+  font-weight: 700;
+}

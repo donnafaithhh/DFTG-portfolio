@@ -1,0 +1,81 @@
+/* Shared by every page: palette, typography, ribbon, cards. */
+:root {
+  --indigo: #6F71A3;
+  --periwinkle: #7C8DBE;
+  --sky: #C5D9ED;
+  --cream: #FFF5D4;
+  --butter: #FFE7BD;
+  --peach: #F0AD8E;
+  --rose: #BA7590;
+  --plum: #A1689E;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Figtree', sans-serif;
+  line-height: 1.6;
+  color: var(--indigo);
+  background: #fff radial-gradient(circle, var(--sky) 1px, transparent 1px) 0 0 / 28px 28px;
+}
+
+main { max-width: 1040px; margin: 0 auto; padding: 48px 24px 96px; }
+
+h1, h2 { color: var(--plum); line-height: 1.15; }
+h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); }
+h2 { font-size: 1.5rem; margin: 0.25rem 0 0.75rem; }
+main > h1 { text-decoration: underline wavy var(--peach) 3px; text-underline-offset: 10px; }
+
+a { color: var(--indigo); }
+a:focus-visible { outline: 3px solid var(--plum); outline-offset: 3px; }
+
+/* Top ribbon */
+.ribbon {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--cream);
+  border-bottom: 3px solid var(--peach);
+}
+.ribbon ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 2rem;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  list-style: none;
+}
+.ribbon a {
+  text-decoration: none;
+  font-weight: 600;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+.ribbon a:hover, .ribbon a[aria-current="page"] { border-bottom-color: var(--rose); }
+
+.card {
+  background: #fff;
+  border: 2px solid var(--periwinkle);
+  border-radius: 16px;
+  box-shadow: 6px 6px 0 var(--sky);
+  padding: 1.5rem;
+}
+
+.bullets { margin: 0.5rem 0; padding-left: 1.2rem; }
+.bullets li::marker { color: var(--rose); }
+
+.meta { margin: 0; font-size: 0.9rem; font-style: italic; }
+
+.button {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  background: var(--butter);
+  border-radius: 99px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #4d4f7c; /* darker indigo, readable on butter */
+}
+.button:hover { background: var(--peach); color: #2f3050; }
