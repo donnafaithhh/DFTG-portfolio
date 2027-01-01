@@ -1,11 +1,10 @@
-/* Competitions page */
-.award { max-width: 640px; border-top: 10px solid var(--peach); }
+/* Competitions page (card layout comes from projects.css) */
+.grid .card { border-top: 10px solid var(--peach); }
 .badge {
-  display: inline-block;
-  margin: 0 0 0.5rem;
+  align-self: flex-start;
+  margin: 0.5rem 0;
   padding: 0.2rem 0.9rem;
   background: var(--butter);
   border-radius: 99px;
   font-weight: 700;
 }
-.awards { display: flex; flex-direction: column; gap: 2rem; }
